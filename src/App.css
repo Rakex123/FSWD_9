@@ -1,0 +1,79 @@
+/* Full page center */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Turn text */
+h2 {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* Board grid */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Boxes */
+.board button {
+  width: 90px;
+  height: 90px;
+  font-size: 30px;
+  font-weight: bold;
+  border: 2px solid #ccc;
+  background: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover */
+.board button:hover {
+  background: #e3f2fd;
+  border-color: #2196f3;
+}
+
+/* Click animation */
+.board button:active {
+  transform: scale(0.95);
+}
+
+/* Restart button */
+.container > button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  background: #2196f3;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Restart hover */
+.container > button:hover {
+  background: #1976d2;
+}
